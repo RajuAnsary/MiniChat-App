@@ -1,0 +1,89 @@
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f6fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.form-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-container h1 {
+  text-align: center;
+  color: #4a69bd;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin: 10px 0 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: #4a69bd;
+  outline: none;
+  box-shadow: 0 0 5px rgba(74,105,189,0.4);
+}
+
+button {
+  padding: 12px;
+  background-color: #4a69bd;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #1e3799;
+}
+
+
+/* Bigger sender badge */
+.sender-badge {
+  font-size: 10rem;  
+  padding: 8px 18px;   
+  border-radius: 12px; 
+}
+
+/* Bigger receiver badge */
+.receiver-badge {
+  font-size: 1.1rem;
+  padding: 8px 18px;
+  border-radius: 12px;
+}
+
+/* Make the arrow bigger */
+.text-xl {
+  font-size: 1.4rem;
+}
